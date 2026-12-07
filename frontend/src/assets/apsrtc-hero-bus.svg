@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="45%" stop-color="#14213D" />
+      <stop offset="78%" stop-color="#4A1D2B" />
+      <stop offset="100%" stop-color="#B5121B" stop-opacity="0.7" />
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="72%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#14213D" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="roadGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="busBody" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8E0D14" />
+      <stop offset="50%" stop-color="#B5121B" />
+      <stop offset="100%" stop-color="#D11924" />
+    </linearGradient>
+  </defs>
+
+  <!-- Sky & Horizon -->
+  <rect width="1600" height="900" fill="url(#skyGrad)" />
+  <rect width="1600" height="900" fill="url(#sunGlow)" />
+
+  <!-- Distant Hills & Village Silhouette -->
+  <path d="M0 530 Q260 440 520 510 T1060 490 T1600 520 L1600 650 L0 650 Z" fill="#182742" opacity="0.75" />
+  <path d="M0 570 Q340 520 720 565 T1360 545 L1600 570 L1600 670 L0 670 Z" fill="#102820" opacity="0.85" />
+
+  <!-- Green Rural Paddy Fields -->
+  <rect x="0" y="610" width="1600" height="120" fill="#123524" />
+  <path d="M0 640 L1600 625 L1600 720 L0 720 Z" fill="#17452E" opacity="0.85" />
+
+  <!-- Palm Trees Left & Right -->
+  <g stroke="#0D2218" stroke-width="6" stroke-linecap="round">
+    <path d="M135 615 Q148 525 140 450" />
+    <path d="M140 450 Q105 435 80 458" />
+    <path d="M140 450 Q118 415 95 422" />
+    <path d="M140 450 Q162 415 188 430" />
+    <path d="M140 450 Q175 442 198 468" />
+
+    <path d="M235 618 Q245 548 240 490" />
+    <path d="M240 490 Q210 478 190 496" />
+    <path d="M240 490 Q265 475 288 492" />
+
+    <path d="M1420 618 Q1405 520 1418 442" />
+    <path d="M1418 442 Q1378 430 1354 452" />
+    <path d="M1418 442 Q1400 404 1378 412" />
+    <path d="M1418 442 Q1448 408 1474 426" />
+    <path d="M1418 442 Q1462 436 1485 462" />
+  </g>
+
+  <!-- Highway -->
+  <path d="M0 680 L1600 650 L1600 900 L0 900 Z" fill="url(#roadGrad)" />
+  <path d="M0 680 L1600 650" stroke="#F59E0B" stroke-width="4" opacity="0.7" />
+  <g stroke="#E2E8F0" stroke-width="6" stroke-dasharray="58 42" opacity="0.45">
+    <line x1="0" y1="790" x2="1600" y2="770" />
+  </g>
+
+  <!-- Bus Drop Shadow -->
+  <ellipse cx="1050" cy="765" rx="340" ry="26" fill="#020617" opacity="0.7" />
+
+  <!-- APSRTC Palle Velugu / Express Bus Illustration -->
+  <g transform="translate(720, 465)">
+    <!-- Main Chassis -->
+    <rect x="20" y="30" width="620" height="235" rx="22" fill="url(#busBody)" stroke="#F8FAFC" stroke-opacity="0.22" stroke-width="2" />
+    <!-- Cream Roof & Lower Band (APSRTC Signature) -->
+    <path d="M35 30 H625 Q640 30 640 46 V68 H20 V46 Q20 30 35 30 Z" fill="#F8F5EE" />
+    <rect x="20" y="168" width="620" height="24" fill="#F8F5EE" />
+    <rect x="20" y="192" width="620" height="8" fill="#F59E0B" />
+
+    <!-- Windshield & Passenger Windows -->
+    <rect x="44" y="82" width="94" height="72" rx="10" fill="#0F172A" stroke="#CBD5E1" stroke-width="2" />
+    <rect x="152" y="84" width="76" height="64" rx="7" fill="#0F172A" stroke="#CBD5E1" stroke-width="2" />
+    <rect x="240" y="84" width="76" height="64" rx="7" fill="#0F172A" stroke="#CBD5E1" stroke-width="2" />
+    <rect x="328" y="84" width="76" height="64" rx="7" fill="#0F172A" stroke="#CBD5E1" stroke-width="2" />
+    <rect x="416" y="84" width="76" height="64" rx="7" fill="#0F172A" stroke="#CBD5E1" stroke-width="2" />
+    <rect x="504" y="84" width="112" height="64" rx="7" fill="#0F172A" stroke="#CBD5E1" stroke-width="2" />
+
+    <!-- Destination Board Glow -->
+    <rect x="48" y="40" width="145" height="22" rx="4" fill="#14213D" />
+    <text x="120" y="55" text-anchor="middle" fill="#FDE68A" font-family="Inter, sans-serif" font-size="11" font-weight="700">POLEPALLI - GUNTUR</text>
+
+    <!-- APSRTC Stripe Label -->
+    <text x="380" y="184" text-anchor="middle" fill="#B5121B" font-family="Inter, sans-serif" font-size="15" font-weight="800" letter-spacing="4">APSRTC • PALLE VELUGU</text>
+
+    <!-- Headlight Beam -->
+    <polygon points="20,224 -240,260 -240,320 20,248" fill="#FEF08A" opacity="0.22" />
+    <rect x="18" y="218" width="14" height="22" rx="4" fill="#FEF08A" />
+
+    <!-- Wheels -->
+    <circle cx="155" cy="265" r="42" fill="#0F172A" stroke="#475569" stroke-width="5" />
+    <circle cx="155" cy="265" r="20" fill="#94A3B8" />
+    <circle cx="155" cy="265" r="7" fill="#1E293B" />
+
+    <circle cx="515" cy="265" r="42" fill="#0F172A" stroke="#475569" stroke-width="5" />
+    <circle cx="515" cy="265" r="20" fill="#94A3B8" />
+    <circle cx="515" cy="265" r="7" fill="#1E293B" />
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+node_modules/
+.env
+.mongodb-binaries/
+database/
+dist/
+*.log
